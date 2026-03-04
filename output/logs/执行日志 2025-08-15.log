@@ -1,0 +1,16 @@
+2025-08-15 15:23:18,706 -> _code_cache.py       [line:105] -> INFO  -> Could not import comtypes.gen, trying to create it.
+2025-08-15 15:23:18,706 -> _code_cache.py       [line:110] -> INFO  -> Created comtypes.gen directory: 'E:\PycharmProjects\python_auto_pytest_project\.venv\Lib\site-packages\comtypes\gen'
+2025-08-15 15:23:18,722 -> _code_cache.py       [line:113] -> INFO  -> Writing __init__.py file: 'E:\PycharmProjects\python_auto_pytest_project\.venv\Lib\site-packages\comtypes\gen\__init__.py'
+2025-08-15 15:23:18,722 -> _code_cache.py       [line:75 ] -> INFO  -> Using writeable comtypes cache directory: 'E:\PycharmProjects\python_auto_pytest_project\.venv\Lib\site-packages\comtypes\gen'
+2025-08-15 15:23:18,737 -> main.py              [line:141] -> INFO  -> ********** Pytest - 执行开始 **********
+2025-08-15 15:23:18,963 -> main.py              [line:152] -> INFO  -> ********** Pytest - 执行异常 **********
+2025-08-15 15:23:18,963 -> main.py              [line:153] -> INFO  -> Traceback (most recent call last):
+  File "E:\PycharmProjects\python_auto_pytest_project\main.py", line 149, in <module>
+    start_pytest(args=arguments, kwargs=parameter)
+  File "E:\PycharmProjects\python_auto_pytest_project\main.py", line 86, in start_pytest
+    ShellUtils.open_application(app="smartimgscan.exe", src=r"E:\信创影像控件v1.9.1")
+  File "E:\PycharmProjects\python_auto_pytest_project\common\ShellUtils.py", line 66, in open_application
+    raise FileNotFoundError(f"应用程序启动失败，无法找到[{app_path}]路径")
+FileNotFoundError: 应用程序启动失败，无法找到[E:\信创影像控件v1.9.1\smartimgscan.exe]路径
+
+2025-08-15 15:23:18,963 -> main.py              [line:154] -> INFO  -> ********** Pytest - 执行异常 **********

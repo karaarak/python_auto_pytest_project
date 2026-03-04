@@ -1,0 +1,44 @@
+# 日志参数相关配置
+logger: # 日志文件名称前缀
+  file_name_prefix: 执行日志
+  # 是否开启文件名称后缀（年月日）
+  file_name_suffix: True
+  # 日志文件轮转频率（年、月、周、天、时、分、秒）
+  timed_rotating: 天
+  # 日志文件保留的备份日志文件数量，当超过这个数量是，最旧的则会被删除（默认值0，代表不处理备份文件）
+  backup_count: 0
+
+# 测试环境信息
+environment:
+  env: CB-SIT3
+  name: 智能服务终端系统
+  python_version: v3.8.5
+  pytest_version: v6.2.5
+  allure_version: v2.9.4
+  uiautomation_version: v2.9.4
+
+# 柜面环境信息
+terminal:
+  # 柜面程序目录
+  istroot: D:\CloudMusic\
+  istname: cloudmusic.exe
+
+# ip
+ip: # sit2路由
+  CB-SIT2: 10.208.86.134
+  # sit3路由
+  CB-SIT3: 10.208.202.34
+
+# 截图路径
+image: # 联网核查人像
+  image_name: 截图.jpg
+
+
+# UI元素定位容错机制（尝试定位30次，每次间隔1秒）
+uiautomation:
+  retry: 10
+  delay: 1
+
+# 外部接口
+api:
+  calcZone: http://10.208.24.14:8512/calc/zone/
